@@ -1,0 +1,10 @@
+University Clinic Chatbot — Complete Bundle
+
+1. run_chatbot.bat — double-click on Windows to install dependencies and launch Streamlit.
+2. run_chatbot.sh — launch on macOS/Linux.
+3. clinic_app_audited/ — Streamlit app, clinic_bot modules, SQLite, CSVs, tests, requirements, and exported visualization PNGs.
+4. clinic_chatbot_professional_audited.ipynb — audited notebook with plots embedded; Run All from this folder.
+5. clinic_chatbot_original.ipynb — preserved original notebook.
+6. README.md — setup and safety notes.
+
+Retrieval plots from the curated question variants are in-sample diagnostics, not held-out accuracy. A confusion matrix requires a human-labelled test dataset.

@@ -1,0 +1,23 @@
+﻿complaint_raw_ar,tablets_raw_ar,ampoules_raw_ar,source_note,chatbot_policy
+صداع,بانادول - كتوفان,كيتولاك,Exact transcription from source; listing is not a personal recommendation.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+مغص بريود,فيسرالجين,سبازموفين,Exact transcription from source; listing is not a personal recommendation.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+مغص قولون,سبازمو دايجستين,سبازنوفين,Exact transcription from source; listing is not a personal recommendation.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+ضغط منخفض ودوخة,نقط كوراسور,محلول ملح,Exact transcription from source; route/context not clarified in raw document.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+ضغط مرتفع وصداع,2/1 كابوتن + بانادول 20 مج,,Raw source notation is ambiguous (including 2/1 and 20 مج); quarantine from chatbot answer until physician confirms exact intended text.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+حرقان بالمعدة وغثيان,أنتودين + موتيليوم,,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+قيء,موتيليوم,دانسيت 8 مج,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+أعراض برد,كولد فري + مسكن + تلفاست,كيتولاك,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+أعراض حساسية,أنالرج,ديكسا,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+حرقان بالعين,نقط ديكساتوبرين,,Source Table 1 lists this under complaint; verify brand/spelling before publishing.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+التهاب بالأذن,نقط أوتال,,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+جيوب أنفية,نقط أوتريفين + أمبيزيم,,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+آلام بالأسنان,كيتوفان,كيتولاك,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+غيبوبة سكر,—,محلول جلوكوز,"Emergency entry; bot must only direct immediate emergency response, never explain administration.",Recorded association only; not personal permission or prescription. Clinician assessment required.
+ضيق بالتنفس,جلسة فاركولين,,Emergency/urgent assessment pathway; bot must not advise self-administration.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+حروق بسيطة,ميبو كريم,,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+كدمات,فولتارين + ريباريل,,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+خراج وصديد,سيفيتراسين (بخاخه),,Exact transcription; confirm exact product spelling.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+شد عضلي,مايوفين,,Exact transcription from source.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+حالات النزيف,كابرون,دايسنون,Emergency assessment; no chatbot dose or administration guidance.,Recorded association only; not personal permission or prescription. Clinician assessment required.
+حالات الجروح,بيتادين + غيار + قطن + شاش,,"Supplies/procedure list, not self-treatment instructions.",Recorded association only; not personal permission or prescription. Clinician assessment required.
+حالات اشتباه كسر,رباط ضاغط أو حامل ذراع,,Support materials listed; requires clinical assessment.,Recorded association only; not personal permission or prescription. Clinician assessment required.
