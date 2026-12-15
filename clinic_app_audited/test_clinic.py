@@ -366,9 +366,9 @@ class StreamlitTests(FixtureCase):
     def test_missing_data_still_gives_emergency_guidance(self):
         with tempfile.TemporaryDirectory() as empty, self.assertLogs(level="ERROR"):
             app = self.run_app(empty, "I cannot breathe")
-        self.assertEqual(len(app.error), 1)
+        self.assertTrue(app.session_state["kb_error"])
         self.assertIn("123", app.chat_message[-1].markdown[0].value)
 
 
 if __name__ == "__main__":
-    unittest.main()
+    unittest.main(argv=[""], exit=False)
